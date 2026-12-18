@@ -12,6 +12,6 @@ export default class DocumentUpload extends OtherProceedingsGetController {
     protected readonly content: TranslationFn,
     protected readonly fieldPrefix: FieldPrefix
   ) {
-    super(__dirname + '/template', generateContent, FieldPrefix.APPLICANT);
+    super(`${__dirname}/template`, generateContent, FieldPrefix.APPLICANT);
   }
 }
