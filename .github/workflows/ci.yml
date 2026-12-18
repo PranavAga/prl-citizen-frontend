@@ -21,7 +21,14 @@ jobs:
           node-version-file: .nvmrc
       - run: yarn install --immutable
       - run: yarn tsc --noEmit -p tsconfig.eslint.json
-      - run: yarn jest --silent --coverage
+      - name: "Tests (PR: only affected tests)"
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BASE: ${{ github.base_ref }}
+        run: yarn jest --silent --passWithNoTests "--changedSince=origin/$PR_BASE"
+      - name: "Tests (master: full suite with coverage)"
+        if: github.event_name != 'pull_request'
+        run: yarn jest --silent --coverage
       - run: node scripts/sonar-eslint-report.js eslint-report.json
       - name: SonarQube scan
         env:
