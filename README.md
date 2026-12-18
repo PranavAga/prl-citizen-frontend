@@ -1,3 +1,5 @@
+> **Copy of [hmcts/prl-citizen-frontend](https://github.com/hmcts/prl-citizen-frontend)** (MIT licence, see LICENSE), used as the target repo for the Debt Collectors night crew. Changes here come from automated, SonarQube-gated PRs. This is not the HMCTS project.
+
 ### prl-citizen-frontend
 
 
