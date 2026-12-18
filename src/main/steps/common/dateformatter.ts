@@ -17,14 +17,13 @@ export const DATE_FORMATTOR = (date, language, context?): string => {
     return formated_Date.getDate() + ' ' + month + ' ' + formated_Date.getFullYear();
   } else if (context === RootContext.C100_REBUILD && Object.values(date).some(value => value === '')) {
     return HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE;
-  } else {
-    const formattedDate = Object.values(date)
-      .toString()
-      .split(',')
-      .filter(item => item !== '')
-      .toString()
-      .split(',')
-      .join('/') as ANYTYPE;
-    return formattedDate;
   }
+  const formattedDate = Object.values(date)
+    .toString()
+    .split(',')
+    .filter(item => item !== '')
+    .toString()
+    .split(',')
+    .join('/') as ANYTYPE;
+  return formattedDate;
 };
