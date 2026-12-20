@@ -69,7 +69,7 @@ export const getRemainingTaskList = (sectionTitles, taskListItems, userCase, use
             id: 'consent-to-the-application',
             text: taskListItems.do_you_consent_to_the_application,
             status: getConsentToApplicationStatus(userCase, userIdamId),
-            href: CONSENT_TO_APPLICATION + '/' + userCase.id,
+            href: `${CONSENT_TO_APPLICATION}/${userCase.id}`,
           },
         ],
       },
