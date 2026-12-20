@@ -294,7 +294,7 @@ export class CosApiClient {
   public async submitRespondentResponse(caseId: string, partyId: string, data: Partial<CaseData>): Promise<CaseWithId> {
     try {
       const response = await this.client.post(
-        config.get('services.cos.url') + `/${caseId}/${partyId}/generate-c7document-final`,
+        `${config.get('services.cos.url')}/${caseId}/${partyId}/generate-c7document-final`,
         data
       );
 
