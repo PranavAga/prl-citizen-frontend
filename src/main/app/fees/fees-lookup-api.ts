@@ -17,7 +17,7 @@ export const getC100ApplicationFee = async (
     };
 
     if (!bypassAuth) {
-      Object.assign(headers, { Authorization: 'Bearer ' + userDetails.accessToken });
+      Object.assign(headers, { Authorization: `Bearer ${userDetails.accessToken}` });
     }
     const url: string = bypassAuth
       ? config.get('services.cos.url') + '/fees-and-payment-apis/getFee/C100_SUBMISSION_FEE'
