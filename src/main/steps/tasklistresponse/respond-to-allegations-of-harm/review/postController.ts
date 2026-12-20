@@ -42,7 +42,7 @@ export default class RespondToAohReviewPostController extends PostController<Any
       } catch (error) {
         client.logError(error);
         throw new Error(
-          'Error occured, failed to save response to AOH. - RespondToAohReviewPostController caseId: ' + caseData.id
+          `Error occured, failed to save response to AOH. - RespondToAohReviewPostController caseId: ${caseData.id}`
         );
       }
     }
