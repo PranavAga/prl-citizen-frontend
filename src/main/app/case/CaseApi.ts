@@ -194,7 +194,7 @@ export const getCaseApi = (userDetails: UserDetails, logger: LoggerInstance): Ca
     Axios.create({
       baseURL: config.get('services.case.url'),
       headers: {
-        Authorization: 'Bearer ' + userDetails.accessToken,
+        Authorization: `Bearer ${userDetails.accessToken}`,
         ServiceAuthorization: getServiceAuthToken(),
         experimental: 'true',
         Accept: '*/*',
