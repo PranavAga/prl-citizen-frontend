@@ -670,7 +670,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['fullName'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['fullName']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['fullName']}`,
         anchorReference: `fullName-applicant-${applicant}`,
         valueHtml: fullname,
         changeUrl: Urls['C100_APPLICANT_ADD_APPLICANTS'],
