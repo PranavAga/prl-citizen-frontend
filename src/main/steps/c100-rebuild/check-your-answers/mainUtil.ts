@@ -328,7 +328,7 @@ export const ChildernDetails = (
     );
 
     newChildDataStorage = newChildDataStorage.concat(
-      populateDateOfBirth(personalDetails, keys, language, id, true, parseInt(child), `${keys['child']}`)
+      populateDateOfBirth(personalDetails, keys, language, id, true, Number.parseInt(child), `${keys['child']}`)
     );
 
     const childOtherGenderDetailsAnchorRef = `gender-child-${child}`;
