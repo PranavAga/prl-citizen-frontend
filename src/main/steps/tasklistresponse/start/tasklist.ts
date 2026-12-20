@@ -92,7 +92,7 @@ export const getRemainingTaskList = (sectionTitles, taskListItems, userCase, use
             id: 'confirm-or-edit-your-contact-details',
             text: taskListItems.confirm_or_edit_your_contact_details,
             status: getConfirmOrEditYourContactDetails(userCase, userIdamId),
-            href: RESPONDENT_CHECK_ANSWERS + '/' + userCase.id,
+            href: `${RESPONDENT_CHECK_ANSWERS}/${userCase.id}`,
           },
           {
             id: 'support_you_need_during_your_case',
