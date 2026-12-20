@@ -723,7 +723,7 @@ export const ApplicantDetails = (
       {
         key: keys['haveYouChangeNameLabel'],
         anchorReference: applicantChangeNameAnchorRef,
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['haveYouChangeNameLabel']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['haveYouChangeNameLabel']}`,
         value: '',
         valueHtml: ApplicantDetailNameParser(personalDetails, keys, language),
         changeUrl: applyParms(Urls['C100_APPLICANTS_PERSONAL_DETAILS'], { applicantId }),
