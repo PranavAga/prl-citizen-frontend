@@ -11,7 +11,7 @@ import { generateContent } from './content';
 @autobind
 export class SignedOutGetController extends GetController {
   constructor() {
-    super(__dirname + '/template', generateContent);
+    super(`${__dirname}/template`, generateContent);
   }
 
   public async get(req: AppRequest, res: Response): Promise<void> {
