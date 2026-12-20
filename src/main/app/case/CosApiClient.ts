@@ -101,10 +101,10 @@ export class CosApiClient {
     };
 
     try {
-      const response = await this.client.post(config.get('services.cos.url') + '/citizen/validate-access-code', data, {
+      const response = await this.client.post(`${config.get('services.cos.url')}/citizen/validate-access-code`, data, {
         headers: {
-          Authorization: 'Bearer ' + user.accessToken,
-          ServiceAuthorization: 'Bearer ' + getServiceAuthToken(),
+          Authorization: 'Bearer ${user.accessToken}',
+          ServiceAuthorization: 'Bearer ${getServiceAuthToken()}',
         },
       });
 
