@@ -708,7 +708,7 @@ export const ApplicantDetails = (
         },
         {
           key: keys['doYouWantToKeep'],
-          visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['doYouWantToKeep']}`,
+          visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['doYouWantToKeep']}`,
           anchorReference: `doYouWantToKeep-applicant-${applicant}`,
           value: '',
           valueHtml: parseStartAndStartAlternativeSubFields('startAlternative', 'contactDetailsPrivateAlternative'),
