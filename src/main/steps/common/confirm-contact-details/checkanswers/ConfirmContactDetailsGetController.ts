@@ -80,8 +80,8 @@ export const validateDataCompletion = (req: AppRequest<Partial<Case>>): void => 
       if (typeof value === 'string' && (!value || value.trim() === '' || value === 'Invalid Date')) {
         req.session.userCase[`${key}`] =
           req.session.lang === 'cy'
-            ? '<span class="govuk-error-message">' + cyContent.completeSection + '</span>'
-            : '<span class="govuk-error-message">' + enContent.completeSection + '</span>';
+            ? `<span class="govuk-error-message">${cyContent.completeSection}</span>`
+            : `<span class="govuk-error-message">${enContent.completeSection}</span>`;
       }
     }
   }
