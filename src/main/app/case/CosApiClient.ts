@@ -312,7 +312,7 @@ export class CosApiClient {
   ): Promise<Document> {
     try {
       const response = await this.client.post(
-        config.get('services.cos.url') + `/citizen/${caseId}/${partyId}/generate-c7document`,
+        `${config.get('services.cos.url')}/citizen/${caseId}/${partyId}/generate-c7document`,
         {
           isWelsh: isDocRequiredInWelsh,
         }
