@@ -510,7 +510,7 @@ export const OtherChildrenDetails = (
           }
         );
         newChildDataStorage = newChildDataStorage.concat(
-          populateDateOfBirth(personalDetails, keys, language, id, false, parseInt(child), 'Other child')
+          populateDateOfBirth(personalDetails, keys, language, id, false, Number.parseInt(child), 'Other child')
         );
         newChildDataStorage.push({
           key: keys['childGenderLabel'],
