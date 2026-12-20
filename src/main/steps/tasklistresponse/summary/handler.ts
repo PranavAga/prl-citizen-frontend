@@ -151,7 +151,7 @@ function mapAddressText(userCase: Partial<CaseWithId>) {
   } else {
     userCase.citizenUserAddressText = userCase.citizenUserAddress1 + ' ';
     if (userCase.citizenUserAddress2) {
-      userCase.citizenUserAddressText = userCase.citizenUserAddressText + userCase.citizenUserAddress2 + ' ';
+      userCase.citizenUserAddressText = `${userCase.citizenUserAddressText}${userCase.citizenUserAddress2} `;
     }
     if (userCase.citizenUserAddressTown) {
       userCase.citizenUserAddressText = userCase.citizenUserAddressText + userCase.citizenUserAddressTown + ' ';
