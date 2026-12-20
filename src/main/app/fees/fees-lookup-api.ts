@@ -12,7 +12,7 @@ export const getC100ApplicationFee = async (
 ): Promise<FeesResponse> => {
   try {
     const headers = {
-      serviceAuthorization: 'Bearer ' + getServiceAuthToken(),
+      serviceAuthorization: `Bearer ${getServiceAuthToken()}`,
       'Content-Type': 'application/json',
     };
 
