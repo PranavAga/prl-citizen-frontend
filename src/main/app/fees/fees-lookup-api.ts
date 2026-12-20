@@ -20,8 +20,8 @@ export const getC100ApplicationFee = async (
       Object.assign(headers, { Authorization: `Bearer ${userDetails.accessToken}` });
     }
     const url: string = bypassAuth
-      ? config.get('services.cos.url') + '/fees-and-payment-apis/getFee/C100_SUBMISSION_FEE'
-      : config.get('services.cos.url') + '/fees-and-payment-apis/getC100ApplicationFees';
+      ? `${config.get('services.cos.url')}/fees-and-payment-apis/getFee/C100_SUBMISSION_FEE`
+      : `${config.get('services.cos.url')}/fees-and-payment-apis/getC100ApplicationFees`;
     const response = await axios.get<FeesResponse>(url, {
       headers,
     });
