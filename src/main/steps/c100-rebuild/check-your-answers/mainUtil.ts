@@ -695,7 +695,7 @@ export const ApplicantDetails = (
       newApplicantData.push(
         {
           key: keys['anyOtherPeopleKnowDetails'],
-          visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${
+          visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${
             keys['anyOtherPeopleKnowDetails']
           }`,
           anchorReference: `anyOtherPeopleKnowDetails-applicant-${applicant}`,
