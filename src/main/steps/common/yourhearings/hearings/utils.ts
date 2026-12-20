@@ -98,7 +98,7 @@ export const generateHearingDaySchedule = (
     const hearingDate = startDate.toFormat('cccc, d LLLL yyyy');
     const startTime = generateHearingTimeDisplayText(startDate);
     const lang = req.session.lang === 'cy' ? cy : en;
-    const startTimeDisplayText = hearingMethod === lang.inter ? startTime + '<br>' + lang.inPersonTime : startTime;
+    const startTimeDisplayText = hearingMethod === lang.inter ? `${startTime}<br>${lang.inPersonTime}` : startTime;
     const durationObject = endDate.diff(startDate);
     const totalHours = durationObject.as('hours');
     const durationInDayOrHours = Math.floor(totalHours);
