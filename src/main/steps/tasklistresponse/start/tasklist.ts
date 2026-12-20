@@ -80,7 +80,7 @@ export const getRemainingTaskList = (sectionTitles, taskListItems, userCase, use
             id: 'keep-your-details-private',
             text: taskListItems.keep_your_details_private,
             status: getKeepYourDetailsPrivateStatus(userCase, userIdamId),
-            href: applyParms(DETAILS_KNOWN, { partyType: PartyType.RESPONDENT }) + '/' + userCase.id,
+            href: applyParms(`${DETAILS_KNOWN}/${userCase.id}`, { partyType: PartyType.RESPONDENT }),
           },
           {
             id: 'contact-preference',
