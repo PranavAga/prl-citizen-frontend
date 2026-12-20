@@ -86,7 +86,7 @@ class ApplicationWithinProceedingsNavigationController {
           }) as PageLink);
 
     const otherApplicationNextStep =
-      parseInt(applicationFee) === 0
+      Number.parseInt(applicationFee) === 0
         ? (applyParms(APPLICATION_WITHIN_PROCEEDINGS_DOCUMENT_UPLOAD, {
             partyType,
             applicationType,
