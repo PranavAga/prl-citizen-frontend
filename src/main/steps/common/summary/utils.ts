@@ -168,7 +168,7 @@ export const getSelectedPrivateDetails = (userCase: Partial<CaseWithId>, languag
         ? contact_private_list_cy[key].charAt(0).toUpperCase() + contact_private_list_cy[key].slice(1) + '</li>'
         : contact_private_list[key].charAt(0).toUpperCase() + contact_private_list[key].slice(1) + '</li>');
   }
-  tempDetails = tempDetails + '</ul>';
+  tempDetails = `${tempDetails}</ul>`;
   return tempDetails;
 };
 
