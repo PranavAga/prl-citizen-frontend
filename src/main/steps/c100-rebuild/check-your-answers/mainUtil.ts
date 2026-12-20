@@ -677,7 +677,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['refuge'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['refuge']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['refuge']}`,
         valueHtml: populateError(
           sessionApplicantData[applicant]['liveInRefuge'],
           getYesNoTranslation(language, sessionApplicantData[applicant]['liveInRefuge'], 'ydwTranslation'),
