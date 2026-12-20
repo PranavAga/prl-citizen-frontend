@@ -368,7 +368,7 @@ export const ChildernDetails = (
       },
       {
         key: keys['orderAppliedFor'],
-        visuallyHiddenText: `${keys['child']} ${parseInt(child) + 1} ${keys['orderAppliedFor']}`,
+        visuallyHiddenText: `${keys['child']} ${Number.parseInt(child) + 1} ${keys['orderAppliedFor']}`,
         value: '',
         anchorReference: `orderAppliedFor-child-${child}`,
         valueHtml: populateError(
