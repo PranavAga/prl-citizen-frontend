@@ -111,7 +111,7 @@ export const getRemainingTaskList = (sectionTitles, taskListItems, userCase, use
             id: 'medation-miam',
             text: taskListItems.mediation_miam,
             status: getMiamStatus(userCase, userIdamId),
-            href: MIAM_START + '/' + userCase.id,
+            href: `${MIAM_START}/${userCase.id}`,
           },
           {
             id: 'current-or-previous-proceedings',
