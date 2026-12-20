@@ -39,7 +39,7 @@ export class CosApiClient {
     this.client = Axios.create({
       baseURL: config.get('services.cos.url'),
       headers: {
-        Authorization: 'Bearer ' + authToken,
+        Authorization: `Bearer ${authToken}`,
         ServiceAuthorization: 'Bearer ' + getServiceAuthToken(),
         Accept: 'application/json',
         'Content-Type': 'application/json',
