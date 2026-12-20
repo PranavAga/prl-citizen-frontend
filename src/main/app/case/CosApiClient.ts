@@ -179,7 +179,7 @@ export class CosApiClient {
         {
           headers: {
             Authorization: `Bearer ${userAccessToken}`,
-            ServiceAuthorization: 'Bearer ' + getServiceAuthToken(),
+            ServiceAuthorization: `Bearer ${getServiceAuthToken()}`,
             Accept: 'application/json',
             'Content-Type': 'application/json',
           },
