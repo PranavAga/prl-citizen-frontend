@@ -335,7 +335,7 @@ export const ChildernDetails = (
     newChildDataStorage.push(
       {
         key: keys['childGenderLabel'],
-        visuallyHiddenText: `${keys['child']} ${parseInt(child) + 1} ${keys['childGenderLabel']}`,
+        visuallyHiddenText: `${keys['child']} ${Number.parseInt(child) + 1} ${keys['childGenderLabel']}`,
         value: '',
         anchorReference: childOtherGenderDetailsAnchorRef,
         valueHtml:
