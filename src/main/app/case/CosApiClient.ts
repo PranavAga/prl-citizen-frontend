@@ -205,7 +205,7 @@ export class CosApiClient {
         caseType,
       };
       const response = await this.client.post(
-        config.get('services.cos.url') + `/citizen/${caseId}/submit-citizen-response`,
+        `${config.get('services.cos.url')}/citizen/${caseId}/submit-citizen-response`,
         data
       );
 
