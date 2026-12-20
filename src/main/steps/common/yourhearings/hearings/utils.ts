@@ -235,7 +235,7 @@ export const prepareCompletedHearingData = (
         const len = hearing.hearingDaySchedule!.length;
         const endDate = hearing.hearingDaySchedule![len - 1].hearingStartDateTime!;
         const endDateFormatted = generateHearingDateDisplayText(req, endDate);
-        dates = dates + ' - ' + endDateFormatted;
+        dates = `${dates} - ${endDateFormatted}`;
       }
       const hearingLength = hearing.hearingDaySchedule?.length;
       const hearingDurationDisplayText =
