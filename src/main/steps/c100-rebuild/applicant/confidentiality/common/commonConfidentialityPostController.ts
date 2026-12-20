@@ -54,9 +54,8 @@ export default class ApplicantCommonConfidentialityController {
     }
     if (this.request.body.saveAndComeLater) {
       return this.parent.saveAndComeLater(this.request, res, this.request.session.userCase);
-    } else {
-      return this.parent.redirect(this.request, res);
     }
+    return this.parent.redirect(this.request, res);
   }
 
   private readonly CofidentialityStartDataUpdate = (applicantId: string): [] => {
