@@ -515,7 +515,7 @@ export const OtherChildrenDetails = (
         newChildDataStorage.push({
           key: keys['childGenderLabel'],
           anchorReference: childGenderAnchorRef,
-          visuallyHiddenText: `${keys['child']} ${parseInt(child) + 1} ${keys['childGenderLabel']}`,
+          visuallyHiddenText: `${keys['child']} ${Number.parseInt(child) + 1} ${keys['childGenderLabel']}`,
           value: translation(personalDetails?.['gender'], language),
           valueHtml: generateGenderHtml(personalDetails, keys, language),
           changeUrl: applyParms(Urls['C100_CHILDERN_OTHER_CHILDREN_PERSONAL_DETAILS'], { childId: id }),
