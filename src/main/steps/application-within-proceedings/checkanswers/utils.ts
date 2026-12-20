@@ -80,9 +80,8 @@ const generateHTMLContent = (
     if (config[id].key === 'isHwfRequired') {
       //need to revisit once awp translation in place
       return getYesNoTranslation(language, userkey, 'doTranslation');
-    } else {
-      return userkey;
     }
+    return userkey;
   } else if (config[id].key === 'typeOfApplication') {
     return language === 'en' ? `${applicationType} ${en.application}` : `${cy.application} ${applicationType}`;
   }
