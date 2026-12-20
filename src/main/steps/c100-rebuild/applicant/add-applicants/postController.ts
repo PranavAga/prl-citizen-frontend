@@ -266,7 +266,7 @@ export default class AddApplicantPostController extends PostController<AnyObject
     }
     if (applicantLastName === '') {
       errorMessageStorage.push({
-        propertyName: 'ApplicantLastName-' + currentIndexPositioninBody,
+        propertyName: `ApplicantLastName-${currentIndexPositioninBody}`,
         errorType: 'required',
       } as never);
     }
