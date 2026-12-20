@@ -95,7 +95,7 @@ export const mapConfirmContactDetails = (partyDetails: PartyDetails): Partial<Ca
   if (!firstName || !lastName) {
     fullName = '';
   } else {
-    fullName = firstName + ' ' + lastName;
+    fullName = `${firstName} ${lastName}`;
   }
   Object.assign(contactDetail, {
     citizenUserLastNames: lastName,
