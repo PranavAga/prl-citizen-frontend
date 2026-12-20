@@ -139,7 +139,7 @@ export function setAddressFields(req: AppRequest): Partial<CaseWithId> {
   ) {
     req.session.userCase.citizenUserAddressText = '';
   } else {
-    req.session.userCase.citizenUserAddressText = req.session.userCase.citizenUserAddress1 + ' ';
+    req.session.userCase.citizenUserAddressText = `${req.session.userCase.citizenUserAddress1} `;
     if (req.session.userCase.citizenUserAddress2) {
       req.session.userCase.citizenUserAddressText =
         req.session.userCase.citizenUserAddressText + req.session.userCase.citizenUserAddress2 + ' ';
