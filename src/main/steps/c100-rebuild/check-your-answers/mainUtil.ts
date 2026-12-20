@@ -730,7 +730,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['childGenderLabel'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['childGenderLabel']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['childGenderLabel']}`,
         anchorReference: applicantGenderAnchorRef,
         value: '',
         valueHtml: generateGenderHtml(personalDetails, keys, language),
