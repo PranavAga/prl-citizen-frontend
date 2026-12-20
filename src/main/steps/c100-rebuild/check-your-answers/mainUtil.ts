@@ -505,7 +505,7 @@ export const OtherChildrenDetails = (
             key: keys['fullName'],
             anchorReference: `fullName-otherChild-${child}`,
             valueHtml: fullName,
-            visuallyHiddenText: `${keys['child']} ${parseInt(child) + 1} ${keys['fullName']}`,
+            visuallyHiddenText: `${keys['child']} ${Number.parseInt(child) + 1} ${keys['fullName']}`,
             changeUrl: Urls['C100_CHILDERN_OTHER_CHILDREN_NAMES'],
           }
         );
