@@ -349,7 +349,7 @@ export class CosApiClient {
         headers: {
           Accept: '*/*',
           'Content-Type': 'multipart/form-data',
-          Authorization: 'Bearer ' + user.accessToken,
+          Authorization: `Bearer ${user.accessToken}`,
           ServiceAuthorization: 'Bearer ' + getServiceAuthToken(),
         },
       });
