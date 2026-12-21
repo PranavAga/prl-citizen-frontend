@@ -807,7 +807,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['voiceMailLabel'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['voiceMailLabel']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['voiceMailLabel']}`,
         anchorReference: `voiceMail-applicant-${applicant}`,
         value: '',
         valueHtml: applicantCourtCanLeaveVoiceMail(
