@@ -63,11 +63,10 @@ export class AOHSequence {
             return C100rebuildJourney
               ? nextC100Url
               : (applyParms(C1A_SAFETY_CONCERNS_REVIEW, { root: RootContext.RESPONDENT }) as PageLink);
-          } else {
-            return C100rebuildJourney
-              ? (applyParms(C1A_SAFETY_CONCERNS_CONCERN_ABOUT, { root: RootContext.C100_REBUILD }) as PageLink)
-              : (applyParms(C1A_SAFETY_CONCERNS_CONCERN_ABOUT, { root: RootContext.RESPONDENT }) as PageLink);
           }
+          return C100rebuildJourney
+            ? (applyParms(C1A_SAFETY_CONCERNS_CONCERN_ABOUT, { root: RootContext.C100_REBUILD }) as PageLink)
+            : (applyParms(C1A_SAFETY_CONCERNS_CONCERN_ABOUT, { root: RootContext.RESPONDENT }) as PageLink);
         },
       },
       {
