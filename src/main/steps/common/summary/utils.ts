@@ -101,9 +101,8 @@ const setkey = (userCase: Partial<CaseWithId>, key: string, language: string | u
     case 'citizenUserLivingInRefugeText':
       if (!userCase.isCitizenLivingInRefuge) {
         return userCase.citizenUserLivingInRefugeText;
-      } else {
-        translationLabel = 'ydwTranslation';
       }
+      translationLabel = 'ydwTranslation';
       break;
     case 'refugeDocumentText':
       return userCase.refugeDocumentText;
