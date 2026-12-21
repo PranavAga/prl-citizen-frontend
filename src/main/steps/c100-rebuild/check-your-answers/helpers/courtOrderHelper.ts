@@ -52,9 +52,8 @@ export const courtTypeOfOrder = (userCase, keys, sessionKey, language) => {
         }
       });
     return (HTML.UNORDER_LIST + mappedVals + HTML.UNORDER_LIST_END).split(',').join('');
-  } else {
-    return HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE;
   }
+  return HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE;
 };
 
 export const courtTypeOfOrderHelper = (userCase, keys, sessionKey, language) => {
