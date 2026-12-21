@@ -33,7 +33,6 @@ export const hasContactPreference = (caseData: CaseWithId, userId: UserDetails['
 export const getChangeLink = (partyType: PartyType, contactPreference: ContactPreference): PageLink => {
   if (partyType === PartyType.RESPONDENT) {
     return contactPreference === ContactPreference.EMAIL ? RESPONDENT_CONTACT_DETAILS : RESPONDENT_ADDRESS_DETAILS;
-  } else {
-    return contactPreference === ContactPreference.EMAIL ? APPLICANT_CONTACT_DETAILS : APPLICANT_ADDRESS_DETAILS;
   }
+  return contactPreference === ContactPreference.EMAIL ? APPLICANT_CONTACT_DETAILS : APPLICANT_ADDRESS_DETAILS;
 };
