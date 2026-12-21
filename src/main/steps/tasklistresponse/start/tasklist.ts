@@ -132,7 +132,7 @@ export const getRemainingTaskList = (sectionTitles, taskListItems, userCase, use
             id: 'international-factors',
             text: taskListItems.international_factors,
             status: getInternationalFactorsStatus(userCase, userIdamId),
-            href: INTERNATIONAL_FACTORS_START + '/' + userCase.id,
+            href: `${INTERNATIONAL_FACTORS_START}/${userCase.id}`,
           },
         ],
       },
