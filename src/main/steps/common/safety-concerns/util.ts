@@ -87,10 +87,9 @@ export const generateContentForLocalComponent = (
       ...parentContent(content),
       form: { ...form, fields: (form.fields as FormFieldsFn)(content.userCase || {}, content.additionalData?.req) },
     };
-  } else {
-    return {
-      ...translations,
-      form: { ...form, fields: (form.fields as FormFieldsFn)(content.userCase || {}, content.additionalData?.req) },
-    };
   }
+  return {
+    ...translations,
+    form: { ...form, fields: (form.fields as FormFieldsFn)(content.userCase || {}, content.additionalData?.req) },
+  };
 };
