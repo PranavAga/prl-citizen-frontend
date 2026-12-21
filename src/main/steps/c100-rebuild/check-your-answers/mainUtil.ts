@@ -777,7 +777,7 @@ export const ApplicantDetails = (
     const applicantAddressAnchorRef = `addressDetails-applicant-${applicant}`;
     newApplicantData.push({
       key: keys['addressDetails'],
-      visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['addressDetails']}`,
+      visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['addressDetails']}`,
       anchorReference: applicantAddressAnchorRef,
       value: '',
       valueHtml: applicantAddressParser(sessionApplicantData[applicant], keys, language),
