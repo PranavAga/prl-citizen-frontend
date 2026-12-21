@@ -269,9 +269,8 @@ export const miamParentAndChildFieldParser = (
     )
       .split(',')
       .join('');
-  } else {
-    return HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE;
   }
+  return HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE;
 };
 
 /* A function that is being assigned to a variable. */
