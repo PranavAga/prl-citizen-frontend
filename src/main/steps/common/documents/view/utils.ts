@@ -330,9 +330,8 @@ const generateDocumentName = (document: CitizenDocuments): string => {
     return document.document.document_filename;
   } else if (document.documentWelsh) {
     return document.documentWelsh.document_filename;
-  } else {
-    return '';
   }
+  return '';
 };
 const prepareOrderDocument = (
   document: DocumentMeta,
