@@ -345,7 +345,7 @@ export class CosApiClient {
         formData.append('file', file.data, file.name);
       }
 
-      const response = await this.client.post(config.get('services.cos.url') + '/upload-citizen-document', formData, {
+      const response = await this.client.post(`${config.get('services.cos.url')}/upload-citizen-document`, formData, {
         headers: {
           Accept: '*/*',
           'Content-Type': 'multipart/form-data',
