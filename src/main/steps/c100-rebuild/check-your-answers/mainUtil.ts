@@ -738,7 +738,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['dobLabel'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['dobLabel']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['dobLabel']}`,
         anchorReference: `dateOfBirth-applicant-${applicant}`,
         valueHtml: populateError(
           personalDetails['dateOfBirth'],
