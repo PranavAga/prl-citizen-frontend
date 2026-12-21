@@ -21,10 +21,9 @@ export default class ContactPostController extends PostController<AnyObject> {
     try {
       if (req.body.goBack) {
         return res.redirect(C100_SCREENING_QUESTIONS_LEGAL_REPRESENTATION_APPLICATION);
-      } else {
-        await req.locals.C100Api.deleteCase(req.session.userCase, req.session);
-        return res.redirect(DASHBOARD_URL);
       }
+      await req.locals.C100Api.deleteCase(req.session.userCase, req.session);
+      return res.redirect(DASHBOARD_URL);
     } catch (e) {
       return res.redirect(DASHBOARD_URL);
     }
