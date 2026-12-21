@@ -46,9 +46,8 @@ export const isC100ApplicationValid = (caseData: CaseWithId, req: AppRequest): b
     const flow = getC100FlowType(caseData, req);
     if (req.session.applicationSettings?.hasC100ApplicationBeenCompleted) {
       return hasC100ApplicationBeenCompleted(flow, req, caseData);
-    } else {
-      return hasC100ApplicationInProgress(flow, caseData);
     }
+    return hasC100ApplicationInProgress(flow, caseData);
   } else {
     return false;
   }
