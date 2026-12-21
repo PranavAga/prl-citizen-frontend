@@ -749,7 +749,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['respondentPlaceOfBirth'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['respondentPlaceOfBirth']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['respondentPlaceOfBirth']}`,
         anchorReference: `placeOfBirth-applicant-${applicant}`,
         valueHtml: populateError(
           personalDetails?.['applicantPlaceOfBirth'],
