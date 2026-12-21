@@ -387,9 +387,8 @@ const prepareHtml = (
             return (
               _.get(keys, nonAttendance) + generateSubfieldlist(userCase, sessionKey, nonAttendance, keys, language)
             );
-          } else {
-            return keys[nonAttendance];
           }
+          return keys[nonAttendance];
         }) +
         HTML.DESCRIPTION_TERM_DETAIL_END;
 };
