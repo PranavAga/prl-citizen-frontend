@@ -1923,7 +1923,7 @@ export const OtherPeopleDetails = (
       } else {
         newOtherPeopleStorage.push({
           key: keys['dobLabel'],
-          visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['dobLabel']}`,
+          visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['dobLabel']}`,
           anchorReference: `dateOfBirth-otherPerson-${respondent}`,
           valueHtml: populateError(
             personalDetails['dateOfBirth'],
