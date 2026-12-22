@@ -2029,7 +2029,7 @@ const generateOtherPersonAddressContent = (sessionOtherPeopleData, index, keys, 
   } else {
     return {
       key: keys['addressDetails'],
-      visuallyHiddenText: `${keys['otherPerson']} ${parseInt(index) + 1} ${keys['addressDetails']}`,
+      visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(index) + 1} ${keys['addressDetails']}`,
       anchorReference: `addressDetails-otherPerson-${index}`,
       value: '',
       valueHtml: otherPeopleAddressParser(sessionOtherPeopleData[index].address, language),
