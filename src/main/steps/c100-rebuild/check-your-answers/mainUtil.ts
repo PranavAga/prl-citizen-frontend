@@ -614,9 +614,7 @@ export const ApplicantDetails = (
       _.isEmpty(sessionApplicantData[applicant]['applicantFirstName']) ||
       _.isEmpty(sessionApplicantData[applicant]['applicantLastName'])
         ? HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE
-        : sessionApplicantData[applicant]['applicantFirstName'] +
-          ' ' +
-          sessionApplicantData[applicant]['applicantLastName'];
+        : `${sessionApplicantData[applicant]['applicantFirstName']} ${sessionApplicantData[applicant]['applicantLastName']}`;
     const applicantNo = Number(applicant) + 1;
     const personalDetails = sessionApplicantData[applicant]['personalDetails'];
     const applicantId = sessionApplicantData[applicant]['id'];
