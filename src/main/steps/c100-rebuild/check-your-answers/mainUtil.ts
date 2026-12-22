@@ -1781,7 +1781,7 @@ export const RespondentDetails = (
         getYesNoTranslation(language, sessionRespondentData[respondent]['liveInRefuge'], 'ydwTranslation'),
         language
       ),
-      visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent) + 1} ${keys['refuge']}`,
+      visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent) + 1} ${keys['refuge']}`,
       changeUrl: applyParms(Urls.STAYING_IN_REFUGE, {
         root: RootContext.C100_REBUILD,
         id: sessionRespondentData[respondent]['id'],
