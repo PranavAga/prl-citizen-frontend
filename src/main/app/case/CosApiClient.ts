@@ -406,7 +406,7 @@ export class CosApiClient {
         hearingNeeded: YesOrNo.YES,
       };
       const response = await this.client.post(
-        config.get('services.cos.url') + '/citizen/link-case-to-account-with-hearing',
+        `${config.get('services.cos.url')}/citizen/link-case-to-account-with-hearing`,
         data
       );
       const { caseData, hearings } = response.data;
