@@ -1899,7 +1899,7 @@ export const OtherPeopleDetails = (
         newOtherPeopleStorage.push(
           {
             key: keys['approxCheckboxLabel'],
-            visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['approxCheckboxLabel']}`,
+            visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['approxCheckboxLabel']}`,
             anchorReference: `isDateOfBirthUnknown-otherPerson-${respondent}`,
             valueHtml: populateError(
               personalDetails['isDateOfBirthUnknown'],
