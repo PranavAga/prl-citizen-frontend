@@ -490,7 +490,7 @@ export class CosApiClient {
           id: caseData.id,
           state: caseData.state,
           ...fromApiFormat(caseData),
-        } as CaseWithId,
+        },
         hearingData: hearings,
       };
     } catch (error) {
