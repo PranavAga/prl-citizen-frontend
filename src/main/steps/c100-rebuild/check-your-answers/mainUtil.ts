@@ -525,7 +525,7 @@ export const OtherChildrenDetails = (
       newChildDataStorage.push(
         {
           key: '',
-          keyHtml: '<h4 class="app-task-list__section">' + keys['child'] + ' 1</h4>',
+          keyHtml: `<h4 class="app-task-list__section">${keys['child']} 1</h4>`,
           value: '',
           changeUrl: '',
         },
