@@ -1667,7 +1667,7 @@ export const RespondentDetails = (
       },
       {
         key: keys['fullName'],
-        visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent) + 1} ${keys['fullName']}`,
+        visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent) + 1} ${keys['fullName']}`,
         anchorReference: `fullName-respondent-${respondent}`,
         valueHtml: respondentFullName,
         changeUrl: applyParms(Urls['C100_RESPONDENT_DETAILS_ADD'], {}),
