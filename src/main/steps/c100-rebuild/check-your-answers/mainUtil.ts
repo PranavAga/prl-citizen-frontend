@@ -2861,7 +2861,7 @@ const genarateRelationshipWithChild = (
 
     rowData.push({
       key: keys['relationshipTo'] + ' ' + childFullName,
-      visuallyHiddenText: `${keyLabel} ${parseInt(partyIndex) + 1} ${keys['relationshipTo'] + ' ' + childFullName}`,
+      visuallyHiddenText: `${keyLabel} ${Number.parseInt(partyIndex) + 1} ${keys['relationshipTo'] + ' ' + childFullName}`,
       anchorReference: `relationshipTo-${partyType}-${partyIndex}-${index}`,
       valueHtml: !relationshipDetails
         ? HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE
