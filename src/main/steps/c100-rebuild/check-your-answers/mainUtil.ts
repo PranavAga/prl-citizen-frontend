@@ -1513,7 +1513,7 @@ const RespondentDetails_AddressAndPersonal = (
     newRespondentStorage.push({
       key: keys['addressDetails'],
       anchorReference: `addressDetails-respondent-${respondent}`,
-      visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent)} ${keys['addressDetails']}`,
+      visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent)} ${keys['addressDetails']}`,
       value: '',
       valueHtml: populateError(
         sessionRespondentData[respondent].address,
