@@ -1956,7 +1956,7 @@ export const OtherPeopleDetails = (
           getYesNoTranslation(language, sessionOtherPeopleData[respondent]['liveInRefuge'], 'ydwTranslation'),
           language
         ),
-        visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['refuge']}`,
+        visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['refuge']}`,
         changeUrl: applyParms(Urls.STAYING_IN_REFUGE, {
           root: RootContext.C100_REBUILD,
           id: sessionOtherPeopleData[respondent]['id'],
