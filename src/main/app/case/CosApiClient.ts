@@ -436,7 +436,7 @@ export class CosApiClient {
    */
   public async retrieveCasesByUserId(): Promise<CaseWithId[]> {
     try {
-      const response = await this.client.get(config.get('services.cos.url') + '/cases');
+      const response = await this.client.get(`${config.get('services.cos.url')}/cases`);
 
       return response.data.map(_case => ({
         ..._case.caseData,
