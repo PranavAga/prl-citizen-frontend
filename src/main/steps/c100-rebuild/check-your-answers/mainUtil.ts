@@ -1674,7 +1674,7 @@ export const RespondentDetails = (
       },
       {
         key: keys['hasNameChanged'],
-        visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent) + 1} ${keys['hasNameChanged']}`,
+        visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent) + 1} ${keys['hasNameChanged']}`,
         anchorReference: `hasNameChanged-respondent-${respondent}`,
         valueHtml: populateError(
           changeNameInformation?.[0],
