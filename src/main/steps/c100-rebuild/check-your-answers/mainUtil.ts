@@ -571,7 +571,7 @@ const generateGenderHtml = (personalDetails, keys: Record<string, string>, langu
         HTML.DESCRIPTION_TERM_DETAIL_END +
         HTML.ROW_END +
         HTML.DESCRIPTION_LIST_END
-    : populateError(personalDetails?.['gender'], translation(personalDetails?.['gender'], language), language) + ' ';
+    : `${populateError(personalDetails?.['gender'], translation(personalDetails?.['gender'], language), language)} `;
 };
 
 export const ApplicantDetailNameParser = (personalDetails, keys, language): string => {
