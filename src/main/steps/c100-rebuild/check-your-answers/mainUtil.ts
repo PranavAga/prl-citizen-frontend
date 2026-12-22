@@ -1881,7 +1881,7 @@ export const OtherPeopleDetails = (
         },
         {
           key: keys['hasNameChanged'],
-          visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['hasNameChanged']}`,
+          visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['hasNameChanged']}`,
           anchorReference: `hasNameChanged-otherPerson-${respondent}`,
           valueHtml: populateError(changeNameInformation, changeNameInformation, language),
           changeUrl: applyParms(Urls['C100_OTHER_PERSON_DETAILS_PERSONAL_DETAILS'], { otherPersonId: id }),
