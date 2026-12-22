@@ -2021,7 +2021,7 @@ const generateOtherPersonAddressContent = (sessionOtherPeopleData, index, keys, 
   ) {
     return {
       key: keys['explainYesLabel'],
-      visuallyHiddenText: `${keys['otherPerson']} ${parseInt(index) + 1} ${keys['explainYesLabel']}`,
+      visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(index) + 1} ${keys['explainYesLabel']}`,
       anchorReference: `addressUnknown-otherPerson-${index}`,
       value: getYesNoTranslation(language, sessionOtherPeopleData[index]['addressUnknown'], 'doTranslation'),
       changeUrl: applyParms(Urls['C100_OTHER_PERSON_DETAILS_ADDRESS_MANUAL'], { otherPersonId: id }),
