@@ -1910,7 +1910,7 @@ export const OtherPeopleDetails = (
           },
           {
             key: keys['approxDobLabel'],
-            visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['approxDobLabel']}`,
+            visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['approxDobLabel']}`,
             anchorReference: `approxDateOfBirth-otherPerson-${respondent}`,
             valueHtml: populateError(
               personalDetails['approxDateOfBirth'],
