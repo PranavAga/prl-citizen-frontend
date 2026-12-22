@@ -1888,7 +1888,7 @@ export const OtherPeopleDetails = (
         },
         {
           key: keys['childGenderLabel'],
-          visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['childGenderLabel']}`,
+          visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['childGenderLabel']}`,
           anchorReference: `childGenderLabel-otherPerson-${respondent}`,
           valueHtml: populateError(childGender, childGender, language),
           changeUrl: applyParms(Urls['C100_OTHER_PERSON_DETAILS_PERSONAL_DETAILS'], { otherPersonId: id }),
