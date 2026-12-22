@@ -1874,7 +1874,7 @@ export const OtherPeopleDetails = (
         },
         {
           key: keys['fullName'],
-          visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${keys['fullName']}`,
+          visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${keys['fullName']}`,
           anchorReference: `fullName-otherPerson-${respondent}`,
           valueHtml: fullName,
           changeUrl: applyParms(Urls['C100_OTHER_PERSON_DETAILS_ADD'], { otherPersonId: id }),
