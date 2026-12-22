@@ -1975,7 +1975,7 @@ export const OtherPeopleDetails = (
         newOtherPeopleStorage.push({
           key: interpolate(keys['isOtherPersonAddressConfidential'], { firstName, lastName }),
           anchorReference: `isAddressConfidential-otherPerson-${respondent}`,
-          visuallyHiddenText: `${keys['otherPerson']} ${parseInt(respondent) + 1} ${
+          visuallyHiddenText: `${keys['otherPerson']} ${Number.parseInt(respondent) + 1} ${
             keys['isOtherPersonAddressConfidential']
           }`,
           valueHtml: populateError(
