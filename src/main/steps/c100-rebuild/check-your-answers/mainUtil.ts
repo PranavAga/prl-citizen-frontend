@@ -821,7 +821,7 @@ export const ApplicantDetails = (
       },
       {
         key: keys['contactPrefernces'],
-        visuallyHiddenText: `${keys['applicantLabel']} ${parseInt(applicant) + 1} ${keys['contactPrefernces']}`,
+        visuallyHiddenText: `${keys['applicantLabel']} ${Number.parseInt(applicant) + 1} ${keys['contactPrefernces']}`,
         anchorReference: `contactPreferences-applicant-${applicant}`,
         valueHtml: populateError(
           sessionApplicantData[applicant].applicantContactDetail?.applicantContactPreferences,
