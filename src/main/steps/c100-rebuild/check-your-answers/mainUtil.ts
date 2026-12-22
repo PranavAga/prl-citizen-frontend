@@ -1749,7 +1749,7 @@ export const RespondentDetails = (
     } else {
       newRespondentStorage.push({
         key: keys['respondentPlaceOfBirth'],
-        visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent) + 1} ${keys['respondentPlaceOfBirth']}`,
+        visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent) + 1} ${keys['respondentPlaceOfBirth']}`,
         anchorReference: `respondentPlaceOfBirth-respondent-${respondent}`,
         valueHtml: populateError(
           personalDetails?.['respondentPlaceOfBirth'],
