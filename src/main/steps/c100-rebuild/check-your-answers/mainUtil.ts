@@ -1793,7 +1793,7 @@ export const RespondentDetails = (
     if (sessionRespondentData.length > 1 && !liveInRefuge) {
       newRespondentStorage.push({
         key: interpolate(keys['doYouWantToKeepResp'], { firstName, lastName }),
-        visuallyHiddenText: `${keys['respondents']} ${parseInt(respondent) + 1} ${interpolate(
+        visuallyHiddenText: `${keys['respondents']} ${Number.parseInt(respondent) + 1} ${interpolate(
           keys['doYouWantToKeepResp'],
           { firstName, lastName }
         )}`,
