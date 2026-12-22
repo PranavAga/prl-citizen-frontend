@@ -465,7 +465,7 @@ export class CosApiClient {
   public async fetchAWPFeeCodeDetails(applicationDetails: AWPFeeDetailsRequest): Promise<FeeDetailsResponse> {
     try {
       const response = await this.client.post<FeeDetailsResponse>(
-        config.get('services.cos.url') + '/fees-and-payment-apis/getFeeCode',
+        `${config.get('services.cos.url')}/fees-and-payment-apis/getFeeCode`,
         applicationDetails
       );
       return response.data;
