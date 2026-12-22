@@ -453,7 +453,7 @@ export class CosApiClient {
   /* eslint-disable @typescript-eslint/no-explicit-any */
   public async retrieveCaseHearingsByCaseId(caseId: string): Promise<{ hearingData: HearingData | null }> {
     try {
-      const response = await this.client.post(config.get('services.cos.url') + `/hearing/${caseId}`);
+      const response = await this.client.post(`${config.get('services.cos.url')}/hearing/${caseId}`);
 
       return { hearingData: response.data };
     } catch (error) {
