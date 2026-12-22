@@ -1546,7 +1546,7 @@ const RespondentDetails_AddressAndPersonal = (
     respondentTelephoneEmailDetails(contactDetails, id, language, false, Number.parseInt(respondent), keys)
   );
   newRespondentStorage.push(
-    respondentTelephoneEmailDetails(contactDetails, id, language, true, parseInt(respondent), keys)
+    respondentTelephoneEmailDetails(contactDetails, id, language, true, Number.parseInt(respondent), keys)
   );
 
   return newRespondentStorage;
