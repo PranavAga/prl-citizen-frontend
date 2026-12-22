@@ -492,7 +492,7 @@ export const OtherChildrenDetails = (
         const fullName =
           _.isEmpty(firstname) || _.isEmpty(lastname)
             ? HTML.ERROR_MESSAGE_SPAN + translation('completeSectionError', language) + HTML.SPAN_CLOSE
-            : firstname + ' ' + lastname;
+            : `${firstname} ${lastname}`;
 
         newChildDataStorage.push(
           {
