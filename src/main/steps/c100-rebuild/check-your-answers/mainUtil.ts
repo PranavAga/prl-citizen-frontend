@@ -979,7 +979,7 @@ export const PastAndCurrentProceedings = (
   const courtOrderDetails =
     '<ul>' +
     userCase['op_courtProceedingsOrders']?.map(
-      order => '<li class="govuk-!-padding-bottom-2">' + keys[`${order}Label`] + '</li>'
+      order => `<li class="govuk-!-padding-bottom-2">${keys[`${order}Label`]}</li>`
     ) +
     '</ul>';
   let SummaryData;
